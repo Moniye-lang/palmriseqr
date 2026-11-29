@@ -7,8 +7,8 @@ import Link from 'next/link';
 import PalmriseLogo from '@/components/PalmriseLogo';
 
 function AdminLoginForm() {
-  const [username, setUsername] = useState('admin');
-  const [password, setPassword] = useState('admin123');
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const router = useRouter();
@@ -125,14 +125,6 @@ function AdminLoginForm() {
             )}
           </button>
         </form>
-
-        {/* Quick Demo Info */}
-        <div className="mt-6 pt-5 border-t border-slate-100 bg-slate-50 -mx-8 -mb-8 p-6 text-center text-xs text-slate-500 space-y-1">
-          <span className="font-bold text-slate-700">Default Credentials</span>
-          <p className="font-mono text-[11px] text-[#1D4ED8]">
-            Username: <span className="font-bold">admin</span> &nbsp;·&nbsp; Password: <span className="font-bold">admin123</span>
-          </p>
-        </div>
 
       </div>
     </div>
