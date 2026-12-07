@@ -92,7 +92,7 @@ export async function sendWhatsAppMessage({
       type: 'text',
       text: {
         preview_url: true,
-        body: `Dear ${guestName},\n\nYou are cordially invited to the Palmrise Executive Gala & Summit 2026! ✨\n\nPlease access and download your official digital QR entry pass using the link below:\n${inviteUrl}\n\nWe look forward to welcoming you.\n— Palmrise Event Management System`,
+        body: `Dear ${guestName},\n\nYou are cordially invited to PalmRise Nostalgia & Ovation 2026! ✨\n\nPlease access and download your official digital QR entry pass using the link below:\n${inviteUrl}\n\nWe look forward to welcoming you.\n— Palmrise Event Management System`,
       },
     };
   }

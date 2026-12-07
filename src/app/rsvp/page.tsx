@@ -160,7 +160,7 @@ function RsvpContent() {
             Guest RSVP &amp; Pass Desk
           </h1>
           <p className="text-xs text-slate-600 max-w-md mx-auto">
-            Please confirm your attendance for the Palmrise Executive Gala. Upon confirmation, your digital QR pass will be immediately generated.
+            Please confirm your attendance for PalmRise Nostalgia &amp; Ovation 2026. Upon confirmation, your digital QR pass will be immediately generated.
           </p>
         </div>
 
@@ -387,7 +387,7 @@ function RsvpContent() {
             </div>
             <h3 className="text-xl font-bold text-slate-900">Response Recorded</h3>
             <p className="text-xs text-slate-600 max-w-sm mx-auto">
-              We regret you are unable to attend the Palmrise Executive Gala. Thank you for notifying us.
+              We regret you are unable to attend PalmRise Nostalgia &amp; Ovation 2026. Thank you for notifying us.
             </p>
           </div>
         )}

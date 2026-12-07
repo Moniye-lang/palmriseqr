@@ -103,11 +103,11 @@ export async function generatePassCanvas(data: PassData): Promise<HTMLCanvasElem
   // Main Event Title
   ctx.fillStyle = '#ffffff';
   ctx.font = 'bold 24px sans-serif';
-  ctx.fillText('PALMRISE EXECUTIVE GALA', w / 2, 80);
+  ctx.fillText('PALMRISE NOSTALGIA & OVATION', w / 2, 80);
 
   ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
   ctx.font = '13px sans-serif';
-  ctx.fillText('Annual Innovation & Leadership Summit 2026', w / 2, 105);
+  ctx.fillText('PalmRise Nostalgia & Ovation 2026', w / 2, 105);
 
   // Red "OFFICIAL ACCESS PASS" Pill in Header
   const pillW = 200;

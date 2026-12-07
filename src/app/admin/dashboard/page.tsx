@@ -153,7 +153,7 @@ export default function AdminDashboard() {
     const link = `${origin}${path}`;
     const message = invite.rsvpSubmitted
       ? [
-          `You are cordially invited to Palmrises OWAMBE & After Party`,
+          `You are cordially invited to PalmRise Nostalgia & Ovation 2026`,
           ``,
           `Dear ${invite.name},`,
           `Your QR pass is ready!`,
@@ -161,7 +161,7 @@ export default function AdminDashboard() {
           `2. Save your QR pass (download or screenshot it) and present it at the venue gate.`,
         ].join('\n')
       : [
-          `You are cordially invited to Palmrises OWAMBE & After Party`,
+          `You are cordially invited to PalmRise Nostalgia & Ovation 2026`,
           ``,
           `Dear ${invite.name},`,
           `Please follow these quick steps:`,
@@ -513,7 +513,7 @@ export default function AdminDashboard() {
               Event Operations Center
             </div>
             <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Palmrise Executive Gala &amp; Summit 2026
+              PalmRise Nostalgia &amp; Ovation 2026
             </h1>
             <p className="text-xs text-slate-500">
               Manage guest vouchers, monitor gate admissions, re-allocate tables, and generate reports.

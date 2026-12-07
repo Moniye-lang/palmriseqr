@@ -174,10 +174,10 @@ export default function GuestPassPage() {
                   Palmrise Event Pass
                 </span>
                 <h1 className="text-2xl font-black tracking-tight text-white mt-1">
-                  Executive Gala
+                  PalmRise Nostalgia &amp; Ovation 2026
                 </h1>
                 <p className="text-xs text-blue-100 mt-0.5">
-                  Annual Innovation &amp; Leadership Summit 2026
+                  Official Digital Entry Pass
                 </p>
               </div>
               <div className="w-10 h-10 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center">
