@@ -8,7 +8,7 @@ try {
 import mongoose from 'mongoose';
 import { v4 as uuidv4 } from 'uuid';
 
-const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://davidadeniyi269:AbsJi834%5EeKGYU%40@cluster0.zwijmfw.mongodb.net/palmrise_events?retryWrites=true&w=majority&appName=Cluster0";
+const MONGO_URI = process.env.MONGO_URI || "";
 
 const inviteSchema = new mongoose.Schema({
   name: { type: String, required: true },
