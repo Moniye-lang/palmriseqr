@@ -151,7 +151,26 @@ export default function AdminDashboard() {
       ? `/invite/${encodeURIComponent(invite.token)}`
       : `/rsvp?token=${encodeURIComponent(invite.token)}`;
     const link = `${origin}${path}`;
-    navigator.clipboard.writeText(link);
+    const message = invite.rsvpSubmitted
+      ? [
+          `You are cordially invited to Palmrises OWAMBE & After Party`,
+          ``,
+          `Dear ${invite.name},`,
+          `Your QR pass is ready!`,
+          `1. Open your pass link: ${link}`,
+          `2. Save your QR pass (download or screenshot it) and present it at the venue gate.`,
+        ].join('\n')
+      : [
+          `You are cordially invited to Palmrises OWAMBE & After Party`,
+          ``,
+          `Dear ${invite.name},`,
+          `Please follow these quick steps:`,
+          `1. Open your invite link: ${link}`,
+          `2. Pick "Joyfully Accept" or "Regretfully Decline".`,
+          `3. Confirm your name and submit to generate your QR pass.`,
+          `4. Save your QR pass (download or screenshot it) and present it at the venue gate.`,
+        ].join('\n');
+    navigator.clipboard.writeText(message);
     setCopyToast(invite.token);
     setTimeout(() => setCopyToast(null), 2500);
   };

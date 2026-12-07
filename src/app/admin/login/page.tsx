@@ -7,8 +7,6 @@ import Link from 'next/link';
 import PalmriseLogo from '@/components/PalmriseLogo';
 
 function AdminLoginForm() {
-  const [username, setUsername] = useState('admin');
-  const [password, setPassword] = useState('admin123');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
