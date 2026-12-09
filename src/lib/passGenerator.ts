@@ -322,7 +322,7 @@ export async function generatePassCanvas(data: PassData): Promise<HTMLCanvasElem
   ctx.fillText('DATE & TIME', 60, currY);
   ctx.fillStyle = '#0f172a';
   ctx.font = 'bold 13px sans-serif';
-  ctx.fillText('Saturday, November 28, 2026  ·  1:00 PM – 8:00 PM', 60, currY + 18);
+  ctx.fillText('19th December 2026  ·  Red Carpet 4PM · Event 5PM', 60, currY + 18);
 
   // Divider
   currY += 40;
@@ -339,10 +339,10 @@ export async function generatePassCanvas(data: PassData): Promise<HTMLCanvasElem
   ctx.fillText('VENUE & LOCATION', 60, currY);
   ctx.fillStyle = '#0f172a';
   ctx.font = 'bold 12px sans-serif';
-  ctx.fillText('The Palmrise Grand Pavilion & Ballrooms', 60, currY + 18);
+  ctx.fillText('25, Along IBB Boulevard', 60, currY + 18);
   ctx.fillStyle = '#64748b';
   ctx.font = '11px sans-serif';
-  ctx.fillText('Main Executive Concourse, Gate 1 Entrance', 60, currY + 34);
+  ctx.fillText('Oke Ilewo, Abeokuta, Ogun State', 60, currY + 34);
 
   // Divider
   currY += 50;
@@ -359,7 +359,7 @@ export async function generatePassCanvas(data: PassData): Promise<HTMLCanvasElem
   ctx.fillText('DRESS CODE & ADMISSION', 60, currY);
   ctx.fillStyle = '#0f172a';
   ctx.font = 'bold 12px sans-serif';
-  ctx.fillText('Smart Formal / Executive Evening Wear  ·  Strictly by QR Pass', 60, currY + 18);
+  ctx.fillText('Owanbe  ·  Strictly by QR Pass', 60, currY + 18);
 
   // 7. Footer Security Strip (y: 865)
   ctx.textAlign = 'center';

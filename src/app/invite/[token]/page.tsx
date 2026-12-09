@@ -152,7 +152,7 @@ export default function GuestPassPage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-900 py-10 px-4 sm:px-6 flex flex-col items-center justify-between relative selection:bg-blue-100">
-      
+
       {/* Top Navigation */}
       <div className="max-w-md w-full mx-auto flex items-center justify-end pb-6">
         <span className="text-[10px] font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">
@@ -162,10 +162,10 @@ export default function GuestPassPage() {
 
       {/* Main Digital Ticket Pass (White Card, Royal Blue Ribbon, Red Highlights) */}
       <div className="w-full max-w-md mx-auto space-y-6 my-auto">
-        
+
         {/* Ticket Container */}
         <div className="card-white rounded-3xl overflow-hidden shadow-2xl border border-slate-200 relative">
-          
+
           {/* Header Ribbon: Deep Royal Blue */}
           <div className="palmrise-gradient-blue text-white p-6 sm:p-7 relative overflow-hidden">
             <div className="relative z-10 flex items-start justify-between">
@@ -191,7 +191,7 @@ export default function GuestPassPage() {
 
           {/* Guest Identity & Badges */}
           <div className="p-6 sm:p-8 space-y-6 text-center">
-            
+
             <div className="space-y-1.5">
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
                 Verified Guest
@@ -303,21 +303,21 @@ export default function GuestPassPage() {
               <div className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
-                  <span className="font-bold text-slate-800">Saturday, Nov 28, 2026</span>
-                  <p className="text-slate-500">1:00 PM – 8:30 PM (Gates open 12:30 PM)</p>
+                  <span className="font-bold text-slate-800">Saturday, 19th December 2026</span>
+                  <p className="text-slate-500">Red Carpet: 4:00 PM · Event: 5:00 PM</p>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
                 <div>
-                  <span className="font-bold text-slate-800">The Palmrise Grand Pavilion</span>
-                  <p className="text-slate-500">Main Concourse, Gate 1 Entrance</p>
+                  <span className="font-bold text-slate-800">25, Along IBB Boulevard</span>
+                  <p className="text-slate-500">Oke Ilewo, Abeokuta, Ogun State</p>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <Shield className="w-4 h-4 text-slate-600 shrink-0 mt-0.5" />
                 <div>
-                  <span className="font-bold text-slate-800">Dress Code: Smart Formal</span>
+                  <span className="font-bold text-slate-800">Dress Code: Owanbe</span>
                   <p className="text-slate-500">Admittance strictly requires verified QR scan</p>
                 </div>
               </div>
