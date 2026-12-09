@@ -51,9 +51,29 @@ function RsvpContent() {
     setLookingUp(true);
     setLookupError(null);
 
+    const fetchWithTimeout = async () => {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 12000);
+      try {
+        const res = await fetch(`/api/invite/${encodeURIComponent(codeToLookup.trim())}`, {
+          cache: 'no-store',
+          signal: controller.signal,
+        });
+        return await res.json();
+      } finally {
+        clearTimeout(timer);
+      }
+    };
+
     try {
-      const res = await fetch(`/api/invite/${encodeURIComponent(codeToLookup.trim())}`);
-      const data = await res.json();
+      let data: any;
+      try {
+        data = await fetchWithTimeout();
+      } catch {
+        // Automatic single retry for flaky mobile connections
+        await new Promise((r) => setTimeout(r, 800));
+        data = await fetchWithTimeout();
+      }
 
       if (data.success && data.invite) {
         const inv = data.invite;
@@ -74,10 +94,10 @@ function RsvpContent() {
           setAdditionalGuestNames(new Array(maxPlus).fill(''));
         }
       } else {
-        setLookupError('Invitation code not recognized. Please check your spelling or contact event organizers.');
+        setLookupError('Invitation code not recognized. Please check your link or tap Retry.');
       }
     } catch (err) {
-      setLookupError('Error verifying invitation code. Please check your connection.');
+      setLookupError('Connection timed out or network error. Please check your internet and tap Retry.');
     } finally {
       setLookingUp(false);
     }

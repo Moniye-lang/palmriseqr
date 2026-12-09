@@ -55,11 +55,31 @@ export default function GuestPassPage() {
   useEffect(() => {
     if (!token) return;
     let isRedirecting = false;
+
+    const fetchWithTimeout = async () => {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 12000);
+      try {
+        const res = await fetch(`/api/invite/${encodeURIComponent(token)}`, {
+          cache: 'no-store',
+          signal: controller.signal,
+        });
+        return await res.json();
+      } finally {
+        clearTimeout(timer);
+      }
+    };
+
     const fetchInvite = async () => {
       try {
         setLoading(true);
-        const res = await fetch(`/api/invite/${encodeURIComponent(token)}`);
-        const data = await res.json();
+        let data: any;
+        try {
+          data = await fetchWithTimeout();
+        } catch {
+          await new Promise((r) => setTimeout(r, 800));
+          data = await fetchWithTimeout();
+        }
 
         if (data.success && data.invite) {
           // If the guest hasn't submitted their RSVP yet, redirect them to fill the form first
@@ -84,7 +104,7 @@ export default function GuestPassPage() {
           setError(data.message || 'Invitation not found. Please verify your token.');
         }
       } catch (err) {
-        setError('Failed to load invitation. Please check your network connection.');
+        setError('Failed to load invitation. Please check your network connection and refresh the page.');
       } finally {
         if (!isRedirecting) {
           setLoading(false);

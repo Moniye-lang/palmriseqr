@@ -1,11 +1,13 @@
 import mongoose from 'mongoose';
 import dns from 'dns';
 
-// Fix for Windows Node.js querySrv ECONNREFUSED on mongodb+srv://
-try {
-  dns.setServers(['8.8.8.8', '1.1.1.1']);
-} catch (e) {
-  // Silent fallback
+// Fix for Windows Node.js local dev querySrv ECONNREFUSED on mongodb+srv://
+if (process.env.NODE_ENV === 'development') {
+  try {
+    dns.setServers(['8.8.8.8', '1.1.1.1']);
+  } catch (e) {
+    // Silent fallback
+  }
 }
 
 let cached = (global as any).mongoose;
@@ -28,6 +30,8 @@ async function dbConnect() {
   if (!cached.promise) {
     const opts = {
       bufferCommands: false,
+      serverSelectionTimeoutMS: 10000,
+      connectTimeoutMS: 10000,
     };
 
     cached.promise = mongoose.connect(MONGO_URI, opts).then((mongoose) => {
