@@ -804,20 +804,6 @@ export default function AdminDashboard() {
                             <ExternalLink className="w-4 h-4" />
                           </Link>
 
-                          {/* Toggle Check-in */}
-                          <button
-                            onClick={() => handleToggleCheckin(inv)}
-                            disabled={actionId === inv._id}
-                            className={`p-1.5 rounded-lg transition-all ${
-                              inv.used
-                                ? 'text-emerald-600 hover:bg-emerald-50'
-                                : 'text-slate-400 hover:text-emerald-600 hover:bg-emerald-50'
-                            }`}
-                            title={inv.used ? 'Mark Unchecked' : 'Mark Checked In'}
-                          >
-                            <CheckCircle2 className="w-4 h-4" />
-                          </button>
-
                           {/* Edit */}
                           <button
                             onClick={() => openEditModal(inv)}
