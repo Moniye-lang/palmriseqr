@@ -58,7 +58,7 @@ export default function GuestPassPage() {
 
     const fetchWithTimeout = async () => {
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 12000);
+      const timer = setTimeout(() => controller.abort(), 60000);
       try {
         const res = await fetch(`/api/invite/${encodeURIComponent(token)}`, {
           cache: 'no-store',
